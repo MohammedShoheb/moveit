@@ -1,0 +1,27 @@
+.feature-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: .75rem;
+}
+.carousel.slide {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 6rem;
+    margin-right: 6rem;
+}
+/* .shohebnavbar {
+    background-color:whitesmoke !important;
+} */
+
+/* 
+.container-fluid  >footer{
+    background-color: gray !important;    */
+}
+.background-image{
+    background-color: lightsteelblue !important;
+    margin-bottom: 4rem !important;
+    padding-bottom: 3rem !important;
+}
+.nav .flex-column>li .nav-link{
+    color: white !important;
+}
